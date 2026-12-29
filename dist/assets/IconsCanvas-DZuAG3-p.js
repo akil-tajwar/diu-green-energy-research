@@ -1,1 +1,0 @@
-import{j as a,V as t}from"./index-C-8rbve6.js";import{C as e}from"./react-three-fiber.esm-DYPdPcyg.js";function n(){return a.jsx(e,{flat:!0,className:"view-canvas",dpr:[1,1.75],gl:{alpha:!0,antialias:!0},eventSource:document.getElementById("root"),children:a.jsx(t.Port,{})})}export{n as default};

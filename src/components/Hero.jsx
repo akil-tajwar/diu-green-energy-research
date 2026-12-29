@@ -4,7 +4,7 @@ import { HERO } from "../data/content";
 import { useOnScreen } from "./hooks";
 
 const HeroScene = lazy(() => import("../three/HeroScene"));
-const TAGS = ["Solar", "Wind", "Hydro", "Bioenergy", "Storage", "Smart grids"];
+const TAGS = ["Solar", "Wind", "Hydro", "Bioenergy", "Storage", "Smart grids", "Green Hydrogen"];
 
 export default function Hero() {
   const [ref, on] = useOnScreen("0px");
