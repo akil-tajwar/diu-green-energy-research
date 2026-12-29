@@ -41,8 +41,8 @@ export default function Leadership() {
             </Reveal>
           ))}
         </div>
-        <Group title="Researchers" people={RESEARCHERS} />
         <Group title="Advisors" people={ADVISORS} />
+        <Group title="Researchers" people={RESEARCHERS} />
       </div>
     </section>
   );

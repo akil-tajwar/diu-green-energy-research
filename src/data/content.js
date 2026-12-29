@@ -96,6 +96,7 @@ export const ADVISORS = [
   { name: "Prof. Tek Tjing Lie", role: "Auckland University of Technology", photo: "/people/tek-lie.jpg", href: "https://academics.aut.ac.nz/tek.lie" },
   { name: "Prof. Nirmal Nair", role: "University of Auckland", photo: "/people/nirmal-nair.jpg", href: "https://profiles.auckland.ac.nz/n-nair" },
   { name: "Prof. Robert Nilssen", role: "Norwegian University of Science and Technology", photo: "/people/robert-nilssen.jpg", href: "https://www.ntnu.edu/employees/robert.nilssen" },
+  { name: "Prof. Luigi Vanfretti", role: "Rensselaer Polytechnic Institute (RPI)", photo: "/people/luigi.jpg", href: "https://faculty.rpi.edu/luigi-vanfretti" },
 ];
 
 export const SUPERVISORS = [abid, fahid, avishek];
@@ -123,11 +124,13 @@ export const PARTNERS = [
   // { group: "Academic Partners", items: [] },
   // { group: "International Partners", items: [] },
   { group: "Industry Partners", items: [
-    { name: "Ulterior Engineering", logo: ulterior }, { name: "NeuralGridX (NGX)", logo: ngx },
-    { name: "UE Energy & Control Ltd.", logo: ueControl }, { name: "Power Grid Company of Bangladesh", logo: pgcb },
-    { name: "Coal Power Generation Company Bangladesh Ltd.", logo: cpgcbl },
-    { name: "North-West Power Generation Company Ltd.", logo: nwpgcl },
-    { name: "Bangladesh Sustainable and Renewable Energy Association", logo: bsrea },
+    { name: "Ulterior Engineering", logo: ulterior, url: "https://ulteriorengineering.com/" },
+    { name: "NeuralGridX (NGX)", logo: ngx, url: "https://neuralgridx.com/" },
+    { name: "UE Energy & Control Ltd.", logo: ueControl, url: "https://ueenergycontrol.com/" },
+    { name: "Power Grid Company of Bangladesh", logo: pgcb, url: "https://powergrid.teletalk.com.bd/" },
+    { name: "Coal Power Generation Company Bangladesh Ltd.", logo: cpgcbl, url: "http://cpgcbl.teletalk.com.bd/" },
+    { name: "North-West Power Generation Company Ltd.", logo: nwpgcl, url: "https://nwpgcl.gov.bd/" },
+    { name: "Bangladesh Sustainable and Renewable Energy Association", logo: bsrea, url: "https://bsreabd.org/" },
   ] },
 ];
 

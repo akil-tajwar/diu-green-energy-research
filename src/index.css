@@ -95,3 +95,51 @@ section[id], footer[id] { scroll-margin-top: 92px; }
 }
 @media (max-width: 640px) { .flow-label { font-size: .62rem; padding: .2rem .45rem; } }
 .gradient-text { background: linear-gradient(100deg, #fff 0%, rgb(var(--c-mint)) 60%, rgb(var(--c-sun)) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* ---- Recruitment Telemetry Console ---- */
+
+@keyframes rt-spin { to { transform: rotate(360deg); } }
+@keyframes rt-spin-rev { to { transform: rotate(-360deg); } }
+
+@keyframes rt-pulse-ring {
+  0% { transform: scale(0.55); opacity: 0.75; }
+  80%, 100% { transform: scale(1.8); opacity: 0; }
+}
+
+@keyframes rt-dash {
+  to { stroke-dashoffset: -260; }
+}
+
+@keyframes rt-node {
+  0%, 100% { r: 2.5; opacity: 0.6; }
+  50% { r: 5; opacity: 1; }
+}
+
+@keyframes rt-grid-drift {
+  from { background-position: 0 0; }
+  to { background-position: 32px 32px; }
+}
+
+@keyframes rt-scan {
+  0% { transform: translateY(-100%); opacity: 0; }
+  15%, 85% { opacity: 0.5; }
+  100% { transform: translateY(500%); opacity: 0; }
+}
+
+@keyframes rt-shimmer {
+  0% { transform: translateX(-120%); }
+  100% { transform: translateX(120%); }
+}
+
+@keyframes rt-particle {
+  0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.2; }
+  50% { transform: translate3d(10px, -26px, 0); opacity: 0.85; }
+}
+
+@keyframes rt-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rt-anim * { animation: none !important; }
+}

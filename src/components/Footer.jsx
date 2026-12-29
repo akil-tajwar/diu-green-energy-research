@@ -5,7 +5,7 @@ import { FOOTER, NAV } from "../data/content";
 
 export default function Footer() {
   return (
-    <footer id="contact" className="bg-forest text-mist on-dark border-t-[3px] border-leaf">
+    <footer className="bg-forest text-mist on-dark border-t-[3px] border-leaf">
       <div className="wrap py-14 grid md:grid-cols-[1.3fr_1fr_1fr] gap-10">
         <div>
           <div className="flex items-center gap-4">
